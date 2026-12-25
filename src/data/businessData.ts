@@ -1,0 +1,501 @@
+export interface ServiceDiscipline {
+  id: 'civil' | 'carpentry' | 'mep';
+  index: string;
+  title: string;
+  shortTitle: string;
+  summary: string;
+  imagePath: string;
+  imageAlt: string;
+  deliverables: string[];
+  residentialFocus: string;
+  commercialFocus: string;
+}
+
+export interface ExecutionStage {
+  id: string;
+  step: string;
+  title: string;
+  tradesCoordinated: string;
+  description: string;
+  clientBenefit: string;
+}
+
+export const BUSINESS_INFO = {
+  name: 'NJS Infra Projects',
+  tagline: 'Engineering Infrastructure. Crafting Exceptional Spaces.',
+  serviceRegions: [
+    'Dombivli',
+    'Thane',
+    'Kalyan',
+    'Navi Mumbai',
+    'Mumbai Metropolitan Region (MMR)',
+  ],
+  address:
+    'Casa Fresca D-109, Lodha Phase-2, Khoni Village, Taloja Bypass Road, Dombivali – 421204, Maharashtra',
+  phones: [
+    {display: '+91 9167495235', href: 'tel:+919167495235', waNumber: '919167495235'},
+    {display: '+91 8080087771', href: 'tel:+918080087771', waNumber: '918080087771'},
+  ],
+  email: 'njsinfraprojects9@gmail.com',
+  instagramHandle: '@njsinfraprojects9',
+  instagramUrl: 'https://www.instagram.com/njsinfraprojects9/',
+  aboutOverview:
+    'NJS Infra Projects is a Dombivali- and Mumbai-based civil and interior contracting firm delivering integrated turnkey solutions for residential and commercial spaces. Instead of coordinating with separate civil workers, carpenters, electricians, and plumbers, clients rely on NJS Infra Projects as a single-point execution partner—managing every stage from structural modification to final interior handover.',
+} as const;
+
+export const HERO_IMAGE = {
+  src: '/src/assets/images/hero_turnkey_interior_1794825954526.jpg',
+  alt: 'Completed turnkey residential and commercial interior featuring travertine vitrified flooring, custom walnut paneling, gypsum ceiling, and warm LED profile lighting',
+};
+
+export const KEY_CAPABILITIES = [
+  {
+    index: '01',
+    label: 'Execution Model',
+    value: 'Single-Point Turnkey',
+    detail: 'One accountable partner from structural work to handover',
+  },
+  {
+    index: '02',
+    label: 'Project Sectors',
+    value: 'Residential & Commercial',
+    detail: 'Apartments, villas, executive offices, and retail spaces',
+  },
+  {
+    index: '03',
+    label: 'Core Disciplines',
+    value: 'Civil · Carpentry · MEP',
+    detail: 'In-house coordination across masonry, joinery, and utilities',
+  },
+  {
+    index: '04',
+    label: 'Service Territory',
+    value: 'Dombivli to MMR',
+    detail: 'Dombivli, Thane, Kalyan, Navi Mumbai & Mumbai Metro',
+  },
+] as const;
+
+export const SERVICE_DISCIPLINES: ServiceDiscipline[] = [
+  {
+    id: 'civil',
+    index: '01',
+    title: 'Civil & Interior Finishing Work',
+    shortTitle: 'Civil & Finishing',
+    summary:
+      'Foundational structural alterations, waterproofing integrity, precision flooring, false ceilings, and smooth architectural wall surfaces built for long-term durability.',
+    imagePath: '/src/assets/images/service_civil_finishing_1794825954492.jpg',
+    imageAlt:
+      'Modern interior showcasing mirror-polished vitrified marble tiling, smooth POP punning walls, and layered gypsum false ceiling',
+    deliverables: [
+      'Structural masonry',
+      'RCC modifications',
+      'Waterproofing',
+      'Vitrified and marble tiling',
+      'Gypsum and grid false ceilings',
+      'POP punning',
+      'On-site carpentry & furniture work',
+      'Interior and exterior painting',
+    ],
+    residentialFocus:
+      'Layout wall modifications, bathroom & terrace waterproofing, Italian marble or large-format vitrified flooring, cove gypsum ceilings, and zero-wave POP punning.',
+    commercialFocus:
+      'Core-and-shell civil prep, acoustic grid ceilings, high-traffic commercial vitrified tiling, fire-rated partitions, and durable exterior/interior paint systems.',
+  },
+  {
+    id: 'carpentry',
+    index: '02',
+    title: 'Furniture & Carpentry Work',
+    shortTitle: 'Furniture & Carpentry',
+    summary:
+      'Precision-built modular and custom woodwork engineered to exact site measurements—combining ergonomic utility, clean joinery, and refined material finishes.',
+    imagePath: '/src/assets/images/service_custom_carpentry_1794825955025.jpg',
+    imageAlt:
+      'Custom modular kitchen, fluted timber acoustic wall paneling, TV console, and floor-to-ceiling wardrobes',
+    deliverables: [
+      'Custom modular kitchens',
+      'Sliding and hinged wardrobes',
+      'TV units',
+      'Executive office desks',
+      'Modular workstations',
+      'Acoustic wall paneling',
+      'Flush doors',
+    ],
+    residentialFocus:
+      'Bespoke modular kitchens, space-saving sliding and hinged wardrobes, living room TV consoles, flush doors, and warm timber wall paneling.',
+    commercialFocus:
+      'Ergonomic modular workstations, custom executive office desks, conference room acoustic wall paneling, reception counters, and heavy-duty flush doors.',
+  },
+  {
+    id: 'mep',
+    index: '03',
+    title: 'Electrical & MEP Work',
+    shortTitle: 'Electrical & MEP',
+    summary:
+      'Safe, concealed mechanical, electrical, and plumbing infrastructure integrated seamlessly behind walls and ceilings before finishing work begins.',
+    imagePath: '/src/assets/images/service_electrical_mep_clean_1794825970188.jpg',
+    imageAlt:
+      'Commercial boardroom showing recessed architectural COB spotlights, linear LED profile lighting, and concealed HVAC diffusers',
+    deliverables: [
+      'Concealed electrical wiring',
+      'Distribution board (DB) setup',
+      'Architectural COB and LED profile lighting',
+      'HVAC ducting coordination',
+      'Concealed sanitary plumbing',
+    ],
+    residentialFocus:
+      'Load-balanced DB setup, concealed copper wiring, layered warm COB & LED profile lighting, split/VRV AC piping, and leak-tested concealed plumbing.',
+    commercialFocus:
+      'Three-phase DB panels, structured workstation power routing, continuous linear LED profile lighting, HVAC ducting coordination, and commercial restroom MEP.',
+  },
+];
+
+export const EXECUTION_STAGES: ExecutionStage[] = [
+  {
+    id: 'stage-1',
+    step: 'Stage 01',
+    title: 'Structural & Civil Foundation',
+    tradesCoordinated: 'Masonry, RCC & Waterproofing Teams',
+    description:
+      'Site survey, demolition where required, structural masonry, RCC modifications, and multi-coat waterproofing across wet areas before any utility chasing begins.',
+    clientBenefit:
+      'Prevents dampness, cracks, and misaligned walls before finishes are ordered.',
+  },
+  {
+    id: 'stage-2',
+    step: 'Stage 02',
+    title: 'Concealed Electrical & MEP Rough-In',
+    tradesCoordinated: 'Electricians, Plumbers & HVAC Technicians',
+    description:
+      'Conduit routing for concealed electrical wiring, distribution board (DB) positioning, concealed sanitary plumbing lines, pressure testing, and HVAC ducting coordination.',
+    clientBenefit:
+      'Eliminates post-painting wall chipping by locking utility routes prior to plastering and ceilings.',
+  },
+  {
+    id: 'stage-3',
+    step: 'Stage 03',
+    title: 'False Ceilings, Flooring & Carpentry',
+    tradesCoordinated: 'POP Artisans, Tilers & Master Carpenters',
+    description:
+      'Vitrified and marble tiling, gypsum and grid false ceilings, POP punning, followed by fabrication and installation of modular kitchens, wardrobes, workstations, acoustic paneling, and flush doors.',
+    clientBenefit:
+      'Zero friction between ceiling heights, lighting cutouts, and floor-to-ceiling carpentry tolerances.',
+  },
+  {
+    id: 'stage-4',
+    step: 'Stage 04',
+    title: 'Architectural Lighting, Paint & Handover',
+    tradesCoordinated: 'Lighting, Painting & Quality Inspection',
+    description:
+      'Final interior and exterior painting coats, architectural COB and LED profile light installation, sanitary fixture mounting, hardware alignment, and thorough snag clearance.',
+    clientBenefit:
+      'Single-point final inspection and ready-to-occupy residential or commercial handover.',
+  },
+];
+
+export type GalleryCategory =
+  | 'Residential Interiors'
+  | 'Healthcare & Clinical'
+  | 'Retail & Hospitality';
+
+export interface GalleryProject {
+  id: string;
+  index: string;
+  title: string;
+  category: GalleryCategory;
+  scopeSummary: string;
+  highlights: string;
+  imagePath: string;
+  imageAlt: string;
+}
+
+export const PROJECT_GALLERY: GalleryProject[] = [
+  {
+    id: 'res-modular-kitchen',
+    index: '01',
+    title: 'U-Shaped Modular Kitchen & Quartz Countertops',
+    category: 'Residential Interiors',
+    scopeSummary: 'Modular Carpentry · Concealed Plumbing · Dado & Marble Tiling',
+    highlights:
+      'Matte charcoal lower cabinetry with copper G-profile handles, high-gloss overhead units, backlit display niche, quartz counters, concealed gas/water lines, and vitrified dado cladding.',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.26_PM_a3444b3b.jpeg',
+    imageAlt:
+      'Completed U-shaped modular kitchen with white quartz countertops, charcoal drawers with copper profiles, and marble-finish flooring',
+  },
+  {
+    id: 'res-luxury-bathroom',
+    index: '02',
+    title: 'Black & Gold Marble-Clad Turnkey Bathroom',
+    category: 'Residential Interiors',
+    scopeSummary: 'Waterproofing · Concealed Sanitary MEP · Glass Partition',
+    highlights:
+      'Multi-coat waterproofing, floor-to-ceiling black-gold veined porcelain wall cladding, frameless toughened glass shower enclosure, backlit round vanity mirror, and matte black fixtures.',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.24_PM_397f600e.jpeg',
+    imageAlt:
+      'Luxury turnkey bathroom featuring black-and-gold marble-vein tiling, frameless glass shower partition, backlit mirror, and matte black sanitaryware',
+  },
+  {
+    id: 'res-dining-geometric-shelf',
+    index: '03',
+    title: 'Dining Hall, Geometric Shelving & Onyx Ceiling',
+    category: 'Residential Interiors',
+    scopeSummary: 'Gypsum False Ceiling · Bespoke Credenza · LED Profile Lighting',
+    highlights:
+      'Backlit alabaster ceiling recess with recessed warm cove, custom geometric floating LED shelf assembly, fluted grey sideboard credenza, and book-matched stone feature wall.',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.28_PM_54eae969.jpeg',
+    imageAlt:
+      'Finished residential dining space with backlit ceiling recess, geometric illuminated wall shelving, and fluted credenza',
+  },
+  {
+    id: 'res-tinted-glass-wardrobe-bedroom',
+    index: '04',
+    title: 'Master Suite with Tinted Glass Sliding Wardrobe',
+    category: 'Residential Interiors',
+    scopeSummary: 'Sliding Wardrobe Carpentry · Fluted Wall Paneling · Cove Ceiling',
+    highlights:
+      'Floor-to-ceiling tinted glass and timber sliding wardrobe, vertical fluted timber columns framing a backlit marble backdrop, chevron upholstered headboard, and perimeter cove ceiling.',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.16_PM_86c48dbc.jpeg',
+    imageAlt:
+      'Master bedroom with tinted glass sliding wardrobe, fluted timber wall columns, marble backdrop, and cove ceiling lighting',
+  },
+  {
+    id: 'res-curved-cove-bedroom',
+    index: '05',
+    title: 'Curved Cove False Ceiling & Full-Wall Wardrobe',
+    category: 'Residential Interiors',
+    scopeSummary: 'POP & Gypsum Ceiling · Loft Carpentry · Backlit Marble Wall',
+    highlights:
+      'Sculpted oval gypsum false ceiling with warm amber cove and continuous LED profile strip, glossy white wardrobe with overhead timber lofts, and geometric upholstered bed back.',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.29_PM__1__bb81e39c.jpeg',
+    imageAlt:
+      'Master bedroom with curved cove false ceiling, white gloss wardrobe with wood lofts, and backlit marble feature wall',
+  },
+  {
+    id: 'res-living-tray-ceiling',
+    index: '06',
+    title: 'Contemporary Living Lounge & Mirror Tray Ceiling',
+    category: 'Residential Interiors',
+    scopeSummary: 'False Ceiling & Mirror Inlay · Italian-Finish Tiling · HVAC Coordination',
+    highlights:
+      'Layered tray false ceiling accented with beveled mirror border, concealed split AC electrical & drain routing, recessed COB downlights, and seamless marble-look vitrified flooring.',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.25_PM_fb5c41fb.jpeg',
+    imageAlt:
+      'Living room interior with mirror-bordered tray false ceiling, concealed AC coordination, and polished marble-finish flooring',
+  },
+  {
+    id: 'res-villa-living-hall',
+    index: '07',
+    title: 'Villa Living Room & Perimeter Cove Execution',
+    category: 'Residential Interiors',
+    scopeSummary: 'Textured Plaster · Cove Lighting · Large-Format Tiling',
+    highlights:
+      'Double-height textured interior wall finishing, continuous warm perimeter ceiling cove lighting, black-framed fenestration coordination, and large-format matte porcelain floor tiling.',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.31_PM_da855cd7.jpeg',
+    imageAlt:
+      'Modern villa living room with perimeter cove lighting, large-format floor tiles, black-framed windows, and pendant fixtures',
+  },
+  {
+    id: 'res-staircase-gallery',
+    index: '08',
+    title: 'Duplex Staircase 3D Paneling & Molded Gallery',
+    category: 'Residential Interiors',
+    scopeSummary: '3D Wall Paneling · Stone Stair Treads · Decorative Lighting',
+    highlights:
+      'Custom hexagonal 3D geometric wall reliefs opposite framed marble-vein moldings, fluted stone staircase risers and treads, recessed warm ceiling box, and chandelier electrical drop.',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.17_PM__1__2203135a.jpeg',
+    imageAlt:
+      'Duplex staircase featuring hexagonal 3D wall panels, framed marble-vein moldings, and stone stair treads',
+  },
+  {
+    id: 'res-backlit-onyx-divider',
+    index: '09',
+    title: 'Backlit Onyx & Walnut Vertical Display Divider',
+    category: 'Residential Interiors',
+    scopeSummary: 'On-Site Carpentry · Translucent Onyx Shelves · Concealed LED',
+    highlights:
+      'Full-height walnut-veneer vertical display partition integrated with illuminated translucent onyx shelving, dark lacquered glass backing, and flush floor-to-ceiling joinery.',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.26_PM__1__b2056fb3.jpeg',
+    imageAlt:
+      'Floor-to-ceiling walnut vertical display unit with backlit translucent onyx shelves in a living room',
+  },
+  {
+    id: 'res-molded-living-wall',
+    index: '10',
+    title: 'Wall Molding Panels & Architectural Sconce Wiring',
+    category: 'Residential Interiors',
+    scopeSummary: 'POP Punning & Moldings · Concealed Electrical · Marble Flooring',
+    highlights:
+      'Zero-wave POP punning with precision geometric wall frame moldings, two-tone velvet-finish interior painting, concealed linear sconce wiring points, and Italian marble skirting.',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.32_PM_43bd369d.jpeg',
+    imageAlt:
+      'Living room wall finished with custom POP moldings, concealed linear wall sconces, and marble flooring',
+  },
+  {
+    id: 'res-matte-curved-wardrobe',
+    index: '11',
+    title: 'Matte White Wardrobe with Curved Wood Alcove',
+    category: 'Residential Interiors',
+    scopeSummary: 'Bespoke Joinery · Flush Door Cladding · Linear Ceiling LEDs',
+    highlights:
+      'Handleless matte white wardrobe engineered with CNC-curved wood-veneer bottom reveals, overhead passage loft, flush laminate-clad door, and triple linear LED ceiling strips.',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.30_PM__1__e69848b9.jpeg',
+    imageAlt:
+      'Custom matte white bedroom wardrobe with curved timber alcove cutouts, overhead loft, and linear ceiling LEDs',
+  },
+  {
+    id: 'res-minimalist-vanity-bedroom',
+    index: '12',
+    title: 'Fluted Paneling, Oval Vanity & Molded Headboard Wall',
+    category: 'Residential Interiors',
+    scopeSummary: 'On-Site Carpentry · Fluted Wall Panels · Cove & Spot Lighting',
+    highlights:
+      'Bespoke curved oval open shelf above a floating curved dresser drawer, white fluted wall backdrop, backlit marble headboard panel, and classic molded accent wall.',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.31_PM__1__e158dae8.jpeg',
+    imageAlt:
+      'Bedroom featuring custom oval wall shelf, floating vanity drawer, vertical fluted paneling, and wall moldings',
+  },
+  {
+    id: 'res-fluted-sliding-partition',
+    index: '13',
+    title: 'Fluted Sliding Partition & Arched Glass Door',
+    category: 'Residential Interiors',
+    scopeSummary: 'Custom Partition Carpentry · Fluted Glass Door · POP Medallion',
+    highlights:
+      'Full-height fluted white & black sliding partition with recessed pocket shelving, custom arched fluted-glass timber door, floating TV console, and ornate POP ceiling medallion.',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.17_PM_8de5b337.jpeg',
+    imageAlt:
+      'Custom fluted sliding partition door with built-in open shelving, arched glass door, and marble-finish flooring',
+  },
+  {
+    id: 'res-bedroom-tv-marble-wall',
+    index: '14',
+    title: 'Bedroom Suite with Backlit TV Niche & Grooved Door',
+    category: 'Residential Interiors',
+    scopeSummary: 'Turnkey Interior · Custom TV Console · Architectural Lighting',
+    highlights:
+      'Integrated bedroom suite combining a backlit marble headboard panel, custom TV wall unit with illuminated display shelves, grooved white flush door, and overhead storage.',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.30_PM_41b67464.jpeg',
+    imageAlt:
+      'Finished bedroom interior showing backlit marble wall, floating TV console, grooved flush door, and cove ceiling',
+  },
+  {
+    id: 'res-sculpted-gypsum-ceiling',
+    index: '15',
+    title: 'Multi-Tier Curved Gypsum & Profile Ceiling',
+    category: 'Residential Interiors',
+    scopeSummary: 'Gypsum False Ceiling · Linear LED Profile · COB Spotlights',
+    highlights:
+      'Double-layered curved gypsum ceiling drop finished in smooth POP punning, fitted with continuous recessed linear LED profile channel, warm indirect cove, and COB downlights.',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.29_PM_39b4510f.jpeg',
+    imageAlt:
+      'Close-up of curved multi-tier gypsum false ceiling with warm indirect cove and continuous LED profile lighting',
+  },
+  {
+    id: 'res-fluted-glass-shutter',
+    index: '16',
+    title: 'Fluted Glass & High-Gloss Acrylic Wardrobe Detail',
+    category: 'Residential Interiors',
+    scopeSummary: 'Precision Carpentry · Aluminum Profile Frames · Soft-Close Hardware',
+    highlights:
+      'Fine joinery execution pairing high-gloss acrylic wardrobe shutters with dark anodized aluminum framing and vertical fluted glass panels fitted with soft-close channels.',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.27_PM_7d83910e.jpeg',
+    imageAlt:
+      'Detail of custom sliding wardrobe door with fluted glass, glossy acrylic finish, and bronze-toned aluminum frame',
+  },
+  {
+    id: 'diag-lab-workstation',
+    index: '17',
+    title: 'Diagnostic Lab Workbench & Cabinetry',
+    category: 'Healthcare & Clinical',
+    scopeSummary: 'Civil Tiling · Modular Carpentry · Electrical & Grid Ceiling',
+    highlights:
+      'Full-height vitrified wall tiling, black granite lab counters, custom glass-shutter upper storage, modular drawers, acoustic grid false ceiling, and multi-circuit power outlets.',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-16_at_6.30.01_PM_3b411ad7.jpeg',
+    imageAlt:
+      'Completed diagnostic laboratory interior with grid false ceiling, recessed LED lights, granite counter, and modular wall cabinets',
+  },
+  {
+    id: 'healthcare-reception',
+    index: '18',
+    title: 'Diagnostic Centre Reception & Waiting Hall',
+    category: 'Healthcare & Clinical',
+    scopeSummary: 'Turnkey Civil · Gypsum Ceiling · MEP & Custom Reception Desk',
+    highlights:
+      'Seamless gypsum false ceiling with recessed downlights, cassette AC coordination, fluted wood reception counter, backlit wall signage, and large-format vitrified flooring.',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-16_at_6.30.01_PM__1__a5e18e5a.jpeg',
+    imageAlt:
+      'Completed medical centre waiting lounge and reception counter with gypsum false ceiling, recessed lighting, and grey vitrified flooring',
+  },
+  {
+    id: 'clinical-corridor',
+    index: '19',
+    title: 'Acoustic Fluted Paneling & Clinical Corridor',
+    category: 'Healthcare & Clinical',
+    scopeSummary: 'Wall Cladding · Marble-Finish Tiling · Concealed MEP',
+    highlights:
+      'Precision vertical fluted timber wall paneling, book-matched marble-veined vitrified cladding, concealed electrical points, and fire-safety MEP integration.',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-16_at_6.29.09_PM_388699f0.jpeg',
+    imageAlt:
+      'Hospital corridor featuring fluted timber wall paneling, marble-finish vitrified cladding, and recessed ceiling lighting',
+  },
+  {
+    id: 'cafe-main-dining',
+    index: '20',
+    title: 'Flagship Café Dining & Suspended Canopy',
+    category: 'Retail & Hospitality',
+    scopeSummary: 'Turnkey Fit-Out · Custom Ceiling Joinery · HVAC & Track Lighting',
+    highlights:
+      'Suspended perforated timber ceiling canopy housing cassette HVAC, exposed dark-finished MEP ceiling with architectural track lighting, and wood-plank vitrified flooring.',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-16_at_6.48.14_PM_c7b43de0.jpeg',
+    imageAlt:
+      'Completed commercial cafe dining hall with suspended woven wood ceiling canopy, track lighting, and custom seating',
+  },
+  {
+    id: 'retail-display-island',
+    index: '21',
+    title: 'Custom Merchandising Island & Feature Wall',
+    category: 'Retail & Hospitality',
+    scopeSummary: 'Bespoke Carpentry · Architectural Lighting · Flooring Transition',
+    highlights:
+      'Curved oak-veneer tiered display island with concealed plinth LED lighting, precision wall wainscoting, custom wall signage mounting, and terrazzo-to-wood floor transition.',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-16_at_6.47.47_PM_4bd09549.jpeg',
+    imageAlt:
+      'Custom curved oak retail display stand with plinth LED lighting and feature wall in a commercial cafe interior',
+  },
+  {
+    id: 'cafe-lounge-bay',
+    index: '22',
+    title: 'Hospitality Seating Bay & Acoustic Soffit',
+    category: 'Retail & Hospitality',
+    scopeSummary: 'Civil Flooring · Carpentry Wainscoting · Electrical & HVAC',
+    highlights:
+      'Integrated ceiling soffit framing climate control diffusers, continuous timber wall wainscoting, framed art illumination, and uniform wood-look tile installation.',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-16_at_6.47.37_PM_50a5abae.jpeg',
+    imageAlt:
+      'Cafe seating bay showing suspended timber ceiling canopy, cassette AC integration, and wood-plank tiled flooring',
+  },
+  {
+    id: 'banquette-pendant-zone',
+    index: '23',
+    title: 'Built-In Banquette & Terrazzo Seating Zone',
+    category: 'Retail & Hospitality',
+    scopeSummary: 'Custom Furniture · Terrazzo Tiling · Decorative Pendant Lighting',
+    highlights:
+      'Continuous upholstered banquette seating with timber millwork, terrazzo floor tiling, suspended globe pendants with track spotlights, and metallic counter cladding.',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-16_at_6.47.51_PM_c2e04a3a.jpeg',
+    imageAlt:
+      'Built-in banquette seating bench, terrazzo floor tiles, and suspended pendant lights in a finished hospitality space',
+  },
+  {
+    id: 'cafe-counter-flooring',
+    index: '24',
+    title: 'Service Counter & Dual-Zone Flooring Execution',
+    category: 'Retail & Hospitality',
+    scopeSummary: 'Full Turnkey · Service Counter Carpentry · MEP & Menu Rigging',
+    highlights:
+      'Curved brass-accented service counter, overhead digital menu board mounting, concealed plumbing & power for kitchen equipment, and flush terrazzo-wood floor inlay.',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-16_at_6.47.54_PM_f2dde8ab.jpeg',
+    imageAlt:
+      'Complete turnkey cafe interior showing curved service counter, terrazzo and wood-grain floor transition, and overhead lighting',
+  },
+];
+
