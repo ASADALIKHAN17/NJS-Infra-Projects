@@ -44,7 +44,7 @@ export const BUSINESS_INFO = {
 } as const;
 
 export const HERO_IMAGE = {
-  src: '/src/assets/images/hero_turnkey_interior_1794825954526.jpg',
+  src: '/images/hero_turnkey_interior_1794825954526.webp',
   alt: 'Completed turnkey residential and commercial interior featuring travertine vitrified flooring, custom walnut paneling, gypsum ceiling, and warm LED profile lighting',
 };
 
@@ -83,7 +83,7 @@ export const SERVICE_DISCIPLINES: ServiceDiscipline[] = [
     shortTitle: 'Civil & Finishing',
     summary:
       'Foundational structural alterations, waterproofing integrity, precision flooring, false ceilings, and smooth architectural wall surfaces built for long-term durability.',
-    imagePath: '/src/assets/images/service_civil_finishing_1794825954492.jpg',
+    imagePath: '/images/service_civil_finishing_1794825954492.webp',
     imageAlt:
       'Modern interior showcasing mirror-polished vitrified marble tiling, smooth POP punning walls, and layered gypsum false ceiling',
     deliverables: [
@@ -108,7 +108,7 @@ export const SERVICE_DISCIPLINES: ServiceDiscipline[] = [
     shortTitle: 'Furniture & Carpentry',
     summary:
       'Precision-built modular and custom woodwork engineered to exact site measurements—combining ergonomic utility, clean joinery, and refined material finishes.',
-    imagePath: '/src/assets/images/service_custom_carpentry_1794825955025.jpg',
+    imagePath: '/images/service_custom_carpentry_1794825955025.webp',
     imageAlt:
       'Custom modular kitchen, fluted timber acoustic wall paneling, TV console, and floor-to-ceiling wardrobes',
     deliverables: [
@@ -132,7 +132,7 @@ export const SERVICE_DISCIPLINES: ServiceDiscipline[] = [
     shortTitle: 'Electrical & MEP',
     summary:
       'Safe, concealed mechanical, electrical, and plumbing infrastructure integrated seamlessly behind walls and ceilings before finishing work begins.',
-    imagePath: '/src/assets/images/service_electrical_mep_clean_1794825970188.jpg',
+    imagePath: '/images/service_electrical_mep_clean_1794825970188.webp',
     imageAlt:
       'Commercial boardroom showing recessed architectural COB spotlights, linear LED profile lighting, and concealed HVAC diffusers',
     deliverables: [
@@ -218,7 +218,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: 'Modular Carpentry · Concealed Plumbing · Dado & Marble Tiling',
     highlights:
       'Matte charcoal lower cabinetry with copper G-profile handles, high-gloss overhead units, backlit display niche, quartz counters, concealed gas/water lines, and vitrified dado cladding.',
-    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.26_PM_a3444b3b.jpeg',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.26_PM_a3444b3b.webp',
     imageAlt:
       'Completed U-shaped modular kitchen with white quartz countertops, charcoal drawers with copper profiles, and marble-finish flooring',
   },
@@ -230,7 +230,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: 'Waterproofing · Concealed Sanitary MEP · Glass Partition',
     highlights:
       'Multi-coat waterproofing, floor-to-ceiling black-gold veined porcelain wall cladding, frameless toughened glass shower enclosure, backlit round vanity mirror, and matte black fixtures.',
-    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.24_PM_397f600e.jpeg',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.24_PM_397f600e.webp',
     imageAlt:
       'Luxury turnkey bathroom featuring black-and-gold marble-vein tiling, frameless glass shower partition, backlit mirror, and matte black sanitaryware',
   },
@@ -242,7 +242,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: 'Gypsum False Ceiling · Bespoke Credenza · LED Profile Lighting',
     highlights:
       'Backlit alabaster ceiling recess with recessed warm cove, custom geometric floating LED shelf assembly, fluted grey sideboard credenza, and book-matched stone feature wall.',
-    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.28_PM_54eae969.jpeg',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.28_PM_54eae969.webp',
     imageAlt:
       'Finished residential dining space with backlit ceiling recess, geometric illuminated wall shelving, and fluted credenza',
   },
@@ -254,7 +254,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: 'Sliding Wardrobe Carpentry · Fluted Wall Paneling · Cove Ceiling',
     highlights:
       'Floor-to-ceiling tinted glass and timber sliding wardrobe, vertical fluted timber columns framing a backlit marble backdrop, chevron upholstered headboard, and perimeter cove ceiling.',
-    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.16_PM_86c48dbc.jpeg',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.16_PM_86c48dbc.webp',
     imageAlt:
       'Master bedroom with tinted glass sliding wardrobe, fluted timber wall columns, marble backdrop, and cove ceiling lighting',
   },
@@ -266,7 +266,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: 'POP & Gypsum Ceiling · Loft Carpentry · Backlit Marble Wall',
     highlights:
       'Sculpted oval gypsum false ceiling with warm amber cove and continuous LED profile strip, glossy white wardrobe with overhead timber lofts, and geometric upholstered bed back.',
-    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.29_PM__1__bb81e39c.jpeg',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.29_PM__1__bb81e39c.webp',
     imageAlt:
       'Master bedroom with curved cove false ceiling, white gloss wardrobe with wood lofts, and backlit marble feature wall',
   },
@@ -278,7 +278,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: 'False Ceiling & Mirror Inlay · Italian-Finish Tiling · HVAC Coordination',
     highlights:
       'Layered tray false ceiling accented with beveled mirror border, concealed split AC electrical & drain routing, recessed COB downlights, and seamless marble-look vitrified flooring.',
-    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.25_PM_fb5c41fb.jpeg',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.25_PM_fb5c41fb.webp',
     imageAlt:
       'Living room interior with mirror-bordered tray false ceiling, concealed AC coordination, and polished marble-finish flooring',
   },
@@ -290,7 +290,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: 'Textured Plaster · Cove Lighting · Large-Format Tiling',
     highlights:
       'Double-height textured interior wall finishing, continuous warm perimeter ceiling cove lighting, black-framed fenestration coordination, and large-format matte porcelain floor tiling.',
-    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.31_PM_da855cd7.jpeg',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.31_PM_da855cd7.webp',
     imageAlt:
       'Modern villa living room with perimeter cove lighting, large-format floor tiles, black-framed windows, and pendant fixtures',
   },
@@ -302,7 +302,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: '3D Wall Paneling · Stone Stair Treads · Decorative Lighting',
     highlights:
       'Custom hexagonal 3D geometric wall reliefs opposite framed marble-vein moldings, fluted stone staircase risers and treads, recessed warm ceiling box, and chandelier electrical drop.',
-    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.17_PM__1__2203135a.jpeg',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.17_PM__1__2203135a.webp',
     imageAlt:
       'Duplex staircase featuring hexagonal 3D wall panels, framed marble-vein moldings, and stone stair treads',
   },
@@ -314,7 +314,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: 'On-Site Carpentry · Translucent Onyx Shelves · Concealed LED',
     highlights:
       'Full-height walnut-veneer vertical display partition integrated with illuminated translucent onyx shelving, dark lacquered glass backing, and flush floor-to-ceiling joinery.',
-    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.26_PM__1__b2056fb3.jpeg',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.26_PM__1__b2056fb3.webp',
     imageAlt:
       'Floor-to-ceiling walnut vertical display unit with backlit translucent onyx shelves in a living room',
   },
@@ -326,7 +326,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: 'POP Punning & Moldings · Concealed Electrical · Marble Flooring',
     highlights:
       'Zero-wave POP punning with precision geometric wall frame moldings, two-tone velvet-finish interior painting, concealed linear sconce wiring points, and Italian marble skirting.',
-    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.32_PM_43bd369d.jpeg',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.32_PM_43bd369d.webp',
     imageAlt:
       'Living room wall finished with custom POP moldings, concealed linear wall sconces, and marble flooring',
   },
@@ -338,7 +338,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: 'Bespoke Joinery · Flush Door Cladding · Linear Ceiling LEDs',
     highlights:
       'Handleless matte white wardrobe engineered with CNC-curved wood-veneer bottom reveals, overhead passage loft, flush laminate-clad door, and triple linear LED ceiling strips.',
-    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.30_PM__1__e69848b9.jpeg',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.30_PM__1__e69848b9.webp',
     imageAlt:
       'Custom matte white bedroom wardrobe with curved timber alcove cutouts, overhead loft, and linear ceiling LEDs',
   },
@@ -350,7 +350,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: 'On-Site Carpentry · Fluted Wall Panels · Cove & Spot Lighting',
     highlights:
       'Bespoke curved oval open shelf above a floating curved dresser drawer, white fluted wall backdrop, backlit marble headboard panel, and classic molded accent wall.',
-    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.31_PM__1__e158dae8.jpeg',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.31_PM__1__e158dae8.webp',
     imageAlt:
       'Bedroom featuring custom oval wall shelf, floating vanity drawer, vertical fluted paneling, and wall moldings',
   },
@@ -362,7 +362,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: 'Custom Partition Carpentry · Fluted Glass Door · POP Medallion',
     highlights:
       'Full-height fluted white & black sliding partition with recessed pocket shelving, custom arched fluted-glass timber door, floating TV console, and ornate POP ceiling medallion.',
-    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.17_PM_8de5b337.jpeg',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.17_PM_8de5b337.webp',
     imageAlt:
       'Custom fluted sliding partition door with built-in open shelving, arched glass door, and marble-finish flooring',
   },
@@ -374,7 +374,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: 'Turnkey Interior · Custom TV Console · Architectural Lighting',
     highlights:
       'Integrated bedroom suite combining a backlit marble headboard panel, custom TV wall unit with illuminated display shelves, grooved white flush door, and overhead storage.',
-    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.30_PM_41b67464.jpeg',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.30_PM_41b67464.webp',
     imageAlt:
       'Finished bedroom interior showing backlit marble wall, floating TV console, grooved flush door, and cove ceiling',
   },
@@ -386,7 +386,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: 'Gypsum False Ceiling · Linear LED Profile · COB Spotlights',
     highlights:
       'Double-layered curved gypsum ceiling drop finished in smooth POP punning, fitted with continuous recessed linear LED profile channel, warm indirect cove, and COB downlights.',
-    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.29_PM_39b4510f.jpeg',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.29_PM_39b4510f.webp',
     imageAlt:
       'Close-up of curved multi-tier gypsum false ceiling with warm indirect cove and continuous LED profile lighting',
   },
@@ -398,7 +398,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: 'Precision Carpentry · Aluminum Profile Frames · Soft-Close Hardware',
     highlights:
       'Fine joinery execution pairing high-gloss acrylic wardrobe shutters with dark anodized aluminum framing and vertical fluted glass panels fitted with soft-close channels.',
-    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.27_PM_7d83910e.jpeg',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-12_at_1.57.27_PM_7d83910e.webp',
     imageAlt:
       'Detail of custom sliding wardrobe door with fluted glass, glossy acrylic finish, and bronze-toned aluminum frame',
   },
@@ -410,7 +410,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: 'Civil Tiling · Modular Carpentry · Electrical & Grid Ceiling',
     highlights:
       'Full-height vitrified wall tiling, black granite lab counters, custom glass-shutter upper storage, modular drawers, acoustic grid false ceiling, and multi-circuit power outlets.',
-    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-16_at_6.30.01_PM_3b411ad7.jpeg',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-16_at_6.30.01_PM_3b411ad7.webp',
     imageAlt:
       'Completed diagnostic laboratory interior with grid false ceiling, recessed LED lights, granite counter, and modular wall cabinets',
   },
@@ -422,7 +422,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: 'Turnkey Civil · Gypsum Ceiling · MEP & Custom Reception Desk',
     highlights:
       'Seamless gypsum false ceiling with recessed downlights, cassette AC coordination, fluted wood reception counter, backlit wall signage, and large-format vitrified flooring.',
-    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-16_at_6.30.01_PM__1__a5e18e5a.jpeg',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-16_at_6.30.01_PM__1__a5e18e5a.webp',
     imageAlt:
       'Completed medical centre waiting lounge and reception counter with gypsum false ceiling, recessed lighting, and grey vitrified flooring',
   },
@@ -434,7 +434,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: 'Wall Cladding · Marble-Finish Tiling · Concealed MEP',
     highlights:
       'Precision vertical fluted timber wall paneling, book-matched marble-veined vitrified cladding, concealed electrical points, and fire-safety MEP integration.',
-    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-16_at_6.29.09_PM_388699f0.jpeg',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-16_at_6.29.09_PM_388699f0.webp',
     imageAlt:
       'Hospital corridor featuring fluted timber wall paneling, marble-finish vitrified cladding, and recessed ceiling lighting',
   },
@@ -446,7 +446,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: 'Turnkey Fit-Out · Custom Ceiling Joinery · HVAC & Track Lighting',
     highlights:
       'Suspended perforated timber ceiling canopy housing cassette HVAC, exposed dark-finished MEP ceiling with architectural track lighting, and wood-plank vitrified flooring.',
-    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-16_at_6.48.14_PM_c7b43de0.jpeg',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-16_at_6.48.14_PM_c7b43de0.webp',
     imageAlt:
       'Completed commercial cafe dining hall with suspended woven wood ceiling canopy, track lighting, and custom seating',
   },
@@ -458,7 +458,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: 'Bespoke Carpentry · Architectural Lighting · Flooring Transition',
     highlights:
       'Curved oak-veneer tiered display island with concealed plinth LED lighting, precision wall wainscoting, custom wall signage mounting, and terrazzo-to-wood floor transition.',
-    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-16_at_6.47.47_PM_4bd09549.jpeg',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-16_at_6.47.47_PM_4bd09549.webp',
     imageAlt:
       'Custom curved oak retail display stand with plinth LED lighting and feature wall in a commercial cafe interior',
   },
@@ -470,7 +470,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: 'Civil Flooring · Carpentry Wainscoting · Electrical & HVAC',
     highlights:
       'Integrated ceiling soffit framing climate control diffusers, continuous timber wall wainscoting, framed art illumination, and uniform wood-look tile installation.',
-    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-16_at_6.47.37_PM_50a5abae.jpeg',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-16_at_6.47.37_PM_50a5abae.webp',
     imageAlt:
       'Cafe seating bay showing suspended timber ceiling canopy, cassette AC integration, and wood-plank tiled flooring',
   },
@@ -482,7 +482,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: 'Custom Furniture · Terrazzo Tiling · Decorative Pendant Lighting',
     highlights:
       'Continuous upholstered banquette seating with timber millwork, terrazzo floor tiling, suspended globe pendants with track spotlights, and metallic counter cladding.',
-    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-16_at_6.47.51_PM_c2e04a3a.jpeg',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-16_at_6.47.51_PM_c2e04a3a.webp',
     imageAlt:
       'Built-in banquette seating bench, terrazzo floor tiles, and suspended pendant lights in a finished hospitality space',
   },
@@ -494,7 +494,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: 'Full Turnkey · Service Counter Carpentry · MEP & Menu Rigging',
     highlights:
       'Curved brass-accented service counter, overhead digital menu board mounting, concealed plumbing & power for kitchen equipment, and flush terrazzo-wood floor inlay.',
-    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-16_at_6.47.54_PM_f2dde8ab.jpeg',
+    imagePath: '/assets/aistudio/WhatsApp_Image_2026-11-16_at_6.47.54_PM_f2dde8ab.webp',
     imageAlt:
       'Complete turnkey cafe interior showing curved service counter, terrazzo and wood-grain floor transition, and overhead lighting',
   },
@@ -506,7 +506,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: '3D Design View · Law Office, Navi Mumbai · Storage Wall · Executive Desk · Profile Lighting',
     highlights:
       'Private cabin for a Navi Mumbai law office in white and royal blue, with a Lady Justice motif on full-height storage, backlit book and file shelving, a fluted-front desk, and a linear pendant light.',
-    imagePath: '/assets/projects/law-office-navi-mumbai/blue-advocate-cabin.jpeg',
+    imagePath: '/assets/projects/law-office-navi-mumbai/blue-advocate-cabin.webp',
     imageAlt:
       '3D design view of a law office cabin with a Lady Justice wall motif, white storage, royal blue backlit shelves, and a fluted desk with two visitor chairs',
   },
@@ -518,7 +518,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: '3D Design View · Law Office, Navi Mumbai · Modular Workstations · Overhead Storage · Task Lighting',
     highlights:
       'Staff work area in the white and royal blue scheme, with a continuous three-seat desk, two rows of overhead cabinets, warm under-cabinet lighting, and a built-in mandir unit beside the entrance.',
-    imagePath: '/assets/projects/law-office-navi-mumbai/blue-workstations.jpeg',
+    imagePath: '/assets/projects/law-office-navi-mumbai/blue-workstations.webp',
     imageAlt:
       '3D design view of a law office workstation bay with three computer desks, white overhead cabinets with blue accents, and a built-in mandir unit',
   },
@@ -530,7 +530,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: '3D Design View · Law Office, Navi Mumbai · Glass Partition · CNC Jaali · Space Planning',
     highlights:
       'Frosted full-height partition that keeps client discussions private, set between the staff workstations with their patterned jaali screen and a compact pantry counter.',
-    imagePath: '/assets/projects/law-office-navi-mumbai/blue-frosted-partition.jpeg',
+    imagePath: '/assets/projects/law-office-navi-mumbai/blue-frosted-partition.webp',
     imageAlt:
       '3D design view of a law office showing a frosted cabin partition between a patterned jaali screen with workstations and a compact pantry',
   },
@@ -542,7 +542,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: '3D Design View · Law Office, Navi Mumbai · Storage Carpentry · Open Shelving · LED Lighting',
     highlights:
       'Full-height glossy storage with royal blue handles and skirting, turning the corner into an open, backlit bookshelf for law books and case files.',
-    imagePath: '/assets/projects/law-office-navi-mumbai/blue-storage-bookshelf.jpeg',
+    imagePath: '/assets/projects/law-office-navi-mumbai/blue-storage-bookshelf.webp',
     imageAlt:
       '3D design view of a law office storage wall with glossy white shutters, royal blue trim, and a tall backlit corner bookshelf',
   },
@@ -554,7 +554,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: '3D Design View · Law Office, Navi Mumbai · Reception Desk · Overhead Storage · Built-In Seating',
     highlights:
       'Compact front desk in royal blue beside a tall storage unit, overhead cabinets, and a cushioned waiting bench with storage below.',
-    imagePath: '/assets/projects/law-office-navi-mumbai/blue-reception-storage.jpeg',
+    imagePath: '/assets/projects/law-office-navi-mumbai/blue-reception-storage.webp',
     imageAlt:
       '3D design view of a law office front area with a royal blue desk, tall white storage unit, overhead cabinets, and a cushioned waiting bench',
   },
@@ -566,7 +566,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: '3D Design View · Law Office, Navi Mumbai · Wall Finish · Floating Shelves · Cove Lighting',
     highlights:
       'High-gloss royal blue wall panel cut on a diagonal with contrast stripes, paired with staggered backlit floating shelves and a warm ceiling light line.',
-    imagePath: '/assets/projects/law-office-navi-mumbai/blue-feature-wall.jpeg',
+    imagePath: '/assets/projects/law-office-navi-mumbai/blue-feature-wall.webp',
     imageAlt:
       '3D design view of a law office wall with a diagonal royal blue panel, staggered backlit floating shelves, and a compact desk',
   },
@@ -578,7 +578,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: '3D Design View · Law Office, Navi Mumbai · Pantry Carpentry · Plumbing Points · Cabinet Lighting',
     highlights:
       'Space-saving pantry counter with overhead and base cabinets, warm under-cabinet lighting, wall-mounted water points, and royal blue trim.',
-    imagePath: '/assets/projects/law-office-navi-mumbai/blue-pantry.jpeg',
+    imagePath: '/assets/projects/law-office-navi-mumbai/blue-pantry.webp',
     imageAlt:
       '3D design view of a law office pantry counter with white cabinets, royal blue trim, and warm under-cabinet lighting',
   },
@@ -590,7 +590,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: '3D Design View · Law Office, Navi Mumbai · Storage Wall · Curved Desk · Glass Partition',
     highlights:
       'Alternate scheme for the same law office cabin, with a curved fluted desk, gold trim, warm backlit wood shelving, full-height storage, and glass side partitions.',
-    imagePath: '/assets/projects/law-office-navi-mumbai/grey-advocate-cabin.jpeg',
+    imagePath: '/assets/projects/law-office-navi-mumbai/grey-advocate-cabin.webp',
     imageAlt:
       '3D design view of a law office cabin with a curved fluted grey desk, gold trim, backlit wood shelves, and glass partitions',
   },
@@ -602,7 +602,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: '3D Design View · Law Office, Navi Mumbai · Modular Workstations · CNC Jaali · Task Lighting',
     highlights:
       'Three-seat staff desk in grey woodgrain with glossy overhead storage, warm under-cabinet lighting, and a mandir unit with a backlit jaali panel.',
-    imagePath: '/assets/projects/law-office-navi-mumbai/grey-workstations.jpeg',
+    imagePath: '/assets/projects/law-office-navi-mumbai/grey-workstations.webp',
     imageAlt:
       '3D design view of a law office workstation bay with three desks in grey woodgrain, white overhead cabinets, and a mandir with a jaali backdrop',
   },
@@ -614,7 +614,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: '3D Design View · Law Office, Navi Mumbai · Glass Partition · Privacy Film · Space Planning',
     highlights:
       'Glass-walled cabin with banded frosted film at the centre of the layout, sharing light with the workstations on one side and the pantry and storage on the other.',
-    imagePath: '/assets/projects/law-office-navi-mumbai/grey-glass-cabin.jpeg',
+    imagePath: '/assets/projects/law-office-navi-mumbai/grey-glass-cabin.webp',
     imageAlt:
       '3D design view of a law office layout with a central glass cabin, frosted privacy bands, workstations, and grey woodgrain storage',
   },
@@ -626,7 +626,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: '3D Design View · Law Office, Navi Mumbai · Glass Partition · Reception Desk · Built-In Seating',
     highlights:
       'View across the glass cabin to the front desk and cushioned waiting bench, with grey woodgrain and white finishes carried through both areas.',
-    imagePath: '/assets/projects/law-office-navi-mumbai/grey-cabin-waiting.jpeg',
+    imagePath: '/assets/projects/law-office-navi-mumbai/grey-cabin-waiting.webp',
     imageAlt:
       '3D design view of a law office with a frosted-band glass cabin beside a front desk and cushioned waiting bench',
   },
@@ -638,7 +638,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: '3D Design View · Law Office, Navi Mumbai · Built-In Seating · Overhead Storage · Reception Desk',
     highlights:
       'Long cushioned waiting bench with cabinets below, glossy overhead storage with gold knobs, and a compact front desk in grey woodgrain.',
-    imagePath: '/assets/projects/law-office-navi-mumbai/grey-waiting-bench.jpeg',
+    imagePath: '/assets/projects/law-office-navi-mumbai/grey-waiting-bench.webp',
     imageAlt:
       '3D design view of a law office waiting area with a long cushioned storage bench, white overhead cabinets, and a compact front desk',
   },
@@ -650,7 +650,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: '3D Design View · Law Office, Navi Mumbai · Storage Carpentry · Loft Cabinets · Woodgrain Finish',
     highlights:
       'Four-door storage wall with loft cabinets above for files and records, next to a curved woodgrain divider that screens the pantry counter.',
-    imagePath: '/assets/projects/law-office-navi-mumbai/grey-storage-wall.jpeg',
+    imagePath: '/assets/projects/law-office-navi-mumbai/grey-storage-wall.webp',
     imageAlt:
       '3D design view of a law office storage wall with four tall shutters and loft cabinets beside a curved woodgrain divider',
   },
@@ -662,7 +662,7 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     scopeSummary: '3D Design View · Law Office, Navi Mumbai · Pantry Carpentry · Plumbing Points · Cabinet Lighting',
     highlights:
       'Pantry counter in light grey woodgrain with gold trim, warm under-cabinet lighting, wall-mounted water points, and matching tall storage alongside.',
-    imagePath: '/assets/projects/law-office-navi-mumbai/grey-pantry.jpeg',
+    imagePath: '/assets/projects/law-office-navi-mumbai/grey-pantry.webp',
     imageAlt:
       '3D design view of a law office pantry in light grey woodgrain with gold trim, under-cabinet lighting, and tall storage',
   },

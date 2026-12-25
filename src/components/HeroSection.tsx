@@ -1,3 +1,5 @@
+"use client";
+
 import {ArrowRight} from 'lucide-react';
 import {BUSINESS_INFO, HERO_IMAGE, KEY_CAPABILITIES} from '../data/businessData';
 import {ResilientImage} from './ResilientImage';

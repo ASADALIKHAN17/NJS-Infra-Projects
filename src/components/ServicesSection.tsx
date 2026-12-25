@@ -1,3 +1,5 @@
+"use client";
+
 import {useState} from 'react';
 import {ArrowUpRight, Check} from 'lucide-react';
 import {SERVICE_DISCIPLINES, ServiceDiscipline} from '../data/businessData';

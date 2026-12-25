@@ -1,3 +1,5 @@
+"use client";
+
 import {useEffect, useState} from 'react';
 import {ChevronLeft, ChevronRight, Expand, X} from 'lucide-react';
 import {GalleryCategory, GalleryProject, PROJECT_GALLERY} from '../data/businessData';

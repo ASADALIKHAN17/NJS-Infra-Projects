@@ -1,3 +1,5 @@
+"use client";
+
 import {useState} from 'react';
 import {Building2} from 'lucide-react';
 
@@ -36,6 +38,8 @@ export function ResilientImage({
     <img
       src={src}
       alt={alt}
+      loading="lazy"
+      decoding="async"
       referrerPolicy="no-referrer"
       onError={() => setHasError(true)}
       className={className}
