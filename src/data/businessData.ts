@@ -195,7 +195,8 @@ export const EXECUTION_STAGES: ExecutionStage[] = [
 export type GalleryCategory =
   | 'Residential Interiors'
   | 'Healthcare & Clinical'
-  | 'Retail & Hospitality';
+  | 'Retail & Hospitality'
+  | 'Office Interiors';
 
 export interface GalleryProject {
   id: string;
@@ -497,5 +498,172 @@ export const PROJECT_GALLERY: GalleryProject[] = [
     imageAlt:
       'Complete turnkey cafe interior showing curved service counter, terrazzo and wood-grain floor transition, and overhead lighting',
   },
+  {
+    id: 'law-office-blue-advocate-cabin',
+    index: '25',
+    title: 'Advocate’s Cabin with Lady Justice Feature Wall',
+    category: 'Office Interiors',
+    scopeSummary: '3D Design View · Law Office, Navi Mumbai · Storage Wall · Executive Desk · Profile Lighting',
+    highlights:
+      'Private cabin for a Navi Mumbai law office in white and royal blue, with a Lady Justice motif on full-height storage, backlit book and file shelving, a fluted-front desk, and a linear pendant light.',
+    imagePath: '/assets/projects/law-office-navi-mumbai/blue-advocate-cabin.jpeg',
+    imageAlt:
+      '3D design view of a law office cabin with a Lady Justice wall motif, white storage, royal blue backlit shelves, and a fluted desk with two visitor chairs',
+  },
+  {
+    id: 'law-office-blue-workstations',
+    index: '26',
+    title: 'Three-Seat Workstation Bay & Mandir Unit',
+    category: 'Office Interiors',
+    scopeSummary: '3D Design View · Law Office, Navi Mumbai · Modular Workstations · Overhead Storage · Task Lighting',
+    highlights:
+      'Staff work area in the white and royal blue scheme, with a continuous three-seat desk, two rows of overhead cabinets, warm under-cabinet lighting, and a built-in mandir unit beside the entrance.',
+    imagePath: '/assets/projects/law-office-navi-mumbai/blue-workstations.jpeg',
+    imageAlt:
+      '3D design view of a law office workstation bay with three computer desks, white overhead cabinets with blue accents, and a built-in mandir unit',
+  },
+  {
+    id: 'law-office-blue-frosted-partition',
+    index: '27',
+    title: 'Frosted Cabin Partition & Jaali Screen',
+    category: 'Office Interiors',
+    scopeSummary: '3D Design View · Law Office, Navi Mumbai · Glass Partition · CNC Jaali · Space Planning',
+    highlights:
+      'Frosted full-height partition that keeps client discussions private, set between the staff workstations with their patterned jaali screen and a compact pantry counter.',
+    imagePath: '/assets/projects/law-office-navi-mumbai/blue-frosted-partition.jpeg',
+    imageAlt:
+      '3D design view of a law office showing a frosted cabin partition between a patterned jaali screen with workstations and a compact pantry',
+  },
+  {
+    id: 'law-office-blue-storage-bookshelf',
+    index: '28',
+    title: 'Full-Height Storage & Backlit Bookshelf',
+    category: 'Office Interiors',
+    scopeSummary: '3D Design View · Law Office, Navi Mumbai · Storage Carpentry · Open Shelving · LED Lighting',
+    highlights:
+      'Full-height glossy storage with royal blue handles and skirting, turning the corner into an open, backlit bookshelf for law books and case files.',
+    imagePath: '/assets/projects/law-office-navi-mumbai/blue-storage-bookshelf.jpeg',
+    imageAlt:
+      '3D design view of a law office storage wall with glossy white shutters, royal blue trim, and a tall backlit corner bookshelf',
+  },
+  {
+    id: 'law-office-blue-reception-storage',
+    index: '29',
+    title: 'Front Desk, Storage & Waiting Bench',
+    category: 'Office Interiors',
+    scopeSummary: '3D Design View · Law Office, Navi Mumbai · Reception Desk · Overhead Storage · Built-In Seating',
+    highlights:
+      'Compact front desk in royal blue beside a tall storage unit, overhead cabinets, and a cushioned waiting bench with storage below.',
+    imagePath: '/assets/projects/law-office-navi-mumbai/blue-reception-storage.jpeg',
+    imageAlt:
+      '3D design view of a law office front area with a royal blue desk, tall white storage unit, overhead cabinets, and a cushioned waiting bench',
+  },
+  {
+    id: 'law-office-blue-feature-wall',
+    index: '30',
+    title: 'Royal Blue Diagonal Feature Wall',
+    category: 'Office Interiors',
+    scopeSummary: '3D Design View · Law Office, Navi Mumbai · Wall Finish · Floating Shelves · Cove Lighting',
+    highlights:
+      'High-gloss royal blue wall panel cut on a diagonal with contrast stripes, paired with staggered backlit floating shelves and a warm ceiling light line.',
+    imagePath: '/assets/projects/law-office-navi-mumbai/blue-feature-wall.jpeg',
+    imageAlt:
+      '3D design view of a law office wall with a diagonal royal blue panel, staggered backlit floating shelves, and a compact desk',
+  },
+  {
+    id: 'law-office-blue-pantry',
+    index: '31',
+    title: 'Compact Pantry with Blue Accents',
+    category: 'Office Interiors',
+    scopeSummary: '3D Design View · Law Office, Navi Mumbai · Pantry Carpentry · Plumbing Points · Cabinet Lighting',
+    highlights:
+      'Space-saving pantry counter with overhead and base cabinets, warm under-cabinet lighting, wall-mounted water points, and royal blue trim.',
+    imagePath: '/assets/projects/law-office-navi-mumbai/blue-pantry.jpeg',
+    imageAlt:
+      '3D design view of a law office pantry counter with white cabinets, royal blue trim, and warm under-cabinet lighting',
+  },
+  {
+    id: 'law-office-grey-advocate-cabin',
+    index: '32',
+    title: 'Advocate’s Cabin in Grey Woodgrain & Gold',
+    category: 'Office Interiors',
+    scopeSummary: '3D Design View · Law Office, Navi Mumbai · Storage Wall · Curved Desk · Glass Partition',
+    highlights:
+      'Alternate scheme for the same law office cabin, with a curved fluted desk, gold trim, warm backlit wood shelving, full-height storage, and glass side partitions.',
+    imagePath: '/assets/projects/law-office-navi-mumbai/grey-advocate-cabin.jpeg',
+    imageAlt:
+      '3D design view of a law office cabin with a curved fluted grey desk, gold trim, backlit wood shelves, and glass partitions',
+  },
+  {
+    id: 'law-office-grey-workstations',
+    index: '33',
+    title: 'Woodgrain Workstation Bay & Backlit Mandir',
+    category: 'Office Interiors',
+    scopeSummary: '3D Design View · Law Office, Navi Mumbai · Modular Workstations · CNC Jaali · Task Lighting',
+    highlights:
+      'Three-seat staff desk in grey woodgrain with glossy overhead storage, warm under-cabinet lighting, and a mandir unit with a backlit jaali panel.',
+    imagePath: '/assets/projects/law-office-navi-mumbai/grey-workstations.jpeg',
+    imageAlt:
+      '3D design view of a law office workstation bay with three desks in grey woodgrain, white overhead cabinets, and a mandir with a jaali backdrop',
+  },
+  {
+    id: 'law-office-grey-glass-cabin',
+    index: '34',
+    title: 'Glass Cabin & Open Office Layout',
+    category: 'Office Interiors',
+    scopeSummary: '3D Design View · Law Office, Navi Mumbai · Glass Partition · Privacy Film · Space Planning',
+    highlights:
+      'Glass-walled cabin with banded frosted film at the centre of the layout, sharing light with the workstations on one side and the pantry and storage on the other.',
+    imagePath: '/assets/projects/law-office-navi-mumbai/grey-glass-cabin.jpeg',
+    imageAlt:
+      '3D design view of a law office layout with a central glass cabin, frosted privacy bands, workstations, and grey woodgrain storage',
+  },
+  {
+    id: 'law-office-grey-cabin-waiting',
+    index: '35',
+    title: 'Glass Cabin with Client Waiting Area',
+    category: 'Office Interiors',
+    scopeSummary: '3D Design View · Law Office, Navi Mumbai · Glass Partition · Reception Desk · Built-In Seating',
+    highlights:
+      'View across the glass cabin to the front desk and cushioned waiting bench, with grey woodgrain and white finishes carried through both areas.',
+    imagePath: '/assets/projects/law-office-navi-mumbai/grey-cabin-waiting.jpeg',
+    imageAlt:
+      '3D design view of a law office with a frosted-band glass cabin beside a front desk and cushioned waiting bench',
+  },
+  {
+    id: 'law-office-grey-waiting-bench',
+    index: '36',
+    title: 'Client Waiting Bench & Overhead Storage',
+    category: 'Office Interiors',
+    scopeSummary: '3D Design View · Law Office, Navi Mumbai · Built-In Seating · Overhead Storage · Reception Desk',
+    highlights:
+      'Long cushioned waiting bench with cabinets below, glossy overhead storage with gold knobs, and a compact front desk in grey woodgrain.',
+    imagePath: '/assets/projects/law-office-navi-mumbai/grey-waiting-bench.jpeg',
+    imageAlt:
+      '3D design view of a law office waiting area with a long cushioned storage bench, white overhead cabinets, and a compact front desk',
+  },
+  {
+    id: 'law-office-grey-storage-wall',
+    index: '37',
+    title: 'Floor-to-Ceiling File Storage Wall',
+    category: 'Office Interiors',
+    scopeSummary: '3D Design View · Law Office, Navi Mumbai · Storage Carpentry · Loft Cabinets · Woodgrain Finish',
+    highlights:
+      'Four-door storage wall with loft cabinets above for files and records, next to a curved woodgrain divider that screens the pantry counter.',
+    imagePath: '/assets/projects/law-office-navi-mumbai/grey-storage-wall.jpeg',
+    imageAlt:
+      '3D design view of a law office storage wall with four tall shutters and loft cabinets beside a curved woodgrain divider',
+  },
+  {
+    id: 'law-office-grey-pantry',
+    index: '38',
+    title: 'Woodgrain Pantry & Tall Storage',
+    category: 'Office Interiors',
+    scopeSummary: '3D Design View · Law Office, Navi Mumbai · Pantry Carpentry · Plumbing Points · Cabinet Lighting',
+    highlights:
+      'Pantry counter in light grey woodgrain with gold trim, warm under-cabinet lighting, wall-mounted water points, and matching tall storage alongside.',
+    imagePath: '/assets/projects/law-office-navi-mumbai/grey-pantry.jpeg',
+    imageAlt:
+      '3D design view of a law office pantry in light grey woodgrain with gold trim, under-cabinet lighting, and tall storage',
+  },
 ];
-

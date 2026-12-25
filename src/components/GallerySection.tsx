@@ -12,6 +12,7 @@ const FILTER_OPTIONS: Array<'All' | GalleryCategory> = [
   'Residential Interiors',
   'Healthcare & Clinical',
   'Retail & Hospitality',
+  'Office Interiors',
 ];
 
 export function GallerySection({onRequestSiteVisit}: GallerySectionProps) {
