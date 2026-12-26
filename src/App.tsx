@@ -6,6 +6,7 @@ import {HeroSection} from './components/HeroSection';
 import {AboutTurnkeySection} from './components/AboutTurnkeySection';
 import {ScopeSelection, ServicesSection} from './components/ServicesSection';
 import {GallerySection} from './components/GallerySection';
+import {FaqSection} from './components/FaqSection';
 import {ContactSection} from './components/ContactSection';
 import {Footer} from './components/Footer';
 
@@ -40,6 +41,7 @@ export default function App() {
         <AboutTurnkeySection />
         <ServicesSection onSelectServiceForInquiry={handleSelectServiceForInquiry} />
         <GallerySection onRequestSiteVisit={scrollToContact} />
+        <FaqSection />
         <ContactSection
           preselectedScope={preselectedScope}
           preselectedSpaceType={preselectedSpaceType}

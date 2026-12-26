@@ -94,30 +94,40 @@ export function AboutTurnkeySection() {
                 })}
               </div>
 
-              <div
-                role="tabpanel"
-                className="mt-6 rounded-md border border-[#111827]/10 bg-[#F8FAFC] p-6"
-              >
-                <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <h4 className="font-display text-lg font-semibold text-[#111827]">
-                    {activeStage.step}: {activeStage.title}
-                  </h4>
-                  <span className="text-xs font-medium text-[#C2410C]">
-                    {activeStage.tradesCoordinated}
-                  </span>
-                </div>
+              {/* All stages stay in the DOM (inactive ones are hidden) so crawlers can read every stage. */}
+              {EXECUTION_STAGES.map((stage) => {
+                const isActive = stage.id === activeStage.id;
+                return (
+                  <div
+                    key={stage.id}
+                    role="tabpanel"
+                    hidden={!isActive}
+                    className={`mt-6 rounded-md border border-[#111827]/10 bg-[#F8FAFC] p-6 ${
+                      isActive ? '' : 'hidden'
+                    }`}
+                  >
+                    <div className="flex flex-wrap items-baseline justify-between gap-2">
+                      <h4 className="font-display text-lg font-semibold text-[#111827]">
+                        {stage.step}: {stage.title}
+                      </h4>
+                      <span className="text-xs font-medium text-[#C2410C]">
+                        {stage.tradesCoordinated}
+                      </span>
+                    </div>
 
-                <p className="mt-3 text-sm leading-relaxed text-[#374151] sm:text-base">
-                  {activeStage.description}
-                </p>
+                    <p className="mt-3 text-sm leading-relaxed text-[#374151] sm:text-base">
+                      {stage.description}
+                    </p>
 
-                <div className="mt-5 border-t border-[#111827]/10 pt-4">
-                  <p className="text-xs font-medium text-[#6B7280]">Why This Matters</p>
-                  <p className="mt-1 text-sm font-medium text-[#111827]">
-                    {activeStage.clientBenefit}
-                  </p>
-                </div>
-              </div>
+                    <div className="mt-5 border-t border-[#111827]/10 pt-4">
+                      <p className="text-xs font-medium text-[#6B7280]">Why This Matters</p>
+                      <p className="mt-1 text-sm font-medium text-[#111827]">
+                        {stage.clientBenefit}
+                      </p>
+                    </div>
+                  </div>
+                );
+              })}
             </div>
           </div>
         </div>

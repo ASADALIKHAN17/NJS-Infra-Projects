@@ -125,6 +125,7 @@ export function GallerySection({onRequestSiteVisit}: GallerySectionProps) {
                   src={project.imagePath}
                   alt={project.imageAlt}
                   fallbackTitle={project.title}
+                  sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
                   className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
                 />
                 <div className="pointer-events-none absolute inset-x-0 bottom-0 flex items-center justify-between bg-gradient-to-t from-[#111827]/75 via-[#111827]/25 to-transparent px-3.5 py-2.5 opacity-95">
@@ -212,11 +213,12 @@ export function GallerySection({onRequestSiteVisit}: GallerySectionProps) {
             </div>
 
             <div className="relative bg-[#111827]">
-              <div className="aspect-[4/3] max-h-[60vh] w-full overflow-hidden">
+              <div className="relative aspect-[4/3] max-h-[60vh] w-full overflow-hidden">
                 <ResilientImage
                   src={lightboxProject.imagePath}
                   alt={lightboxProject.imageAlt}
                   fallbackTitle={lightboxProject.title}
+                  sizes="(min-width: 1024px) 896px, 100vw"
                   className="h-full w-full object-contain"
                 />
               </div>

@@ -119,18 +119,20 @@ export function ServicesSection({onSelectServiceForInquiry}: ServicesSectionProp
             return (
               <article
                 key={discipline.id}
-                className="grid grid-cols-1 items-stretch overflow-hidden rounded-lg border border-[#111827]/10 bg-white lg:grid-cols-12"
+                id={discipline.id}
+                className="grid scroll-mt-24 grid-cols-1 items-stretch overflow-hidden rounded-lg border border-[#111827]/10 bg-white lg:grid-cols-12"
               >
                 <div
                   className={`lg:col-span-5 ${
                     reverseMedia ? 'lg:order-2' : 'lg:order-1'
                   } bg-[#F3F4F6]`}
                 >
-                  <div className="aspect-[4/3] h-full w-full overflow-hidden lg:aspect-auto">
+                  <div className="relative aspect-[4/3] h-full w-full overflow-hidden lg:aspect-auto">
                     <ResilientImage
                       src={discipline.imagePath}
                       alt={discipline.imageAlt}
                       fallbackTitle={discipline.title}
+                      sizes="(min-width: 1024px) 42vw, 100vw"
                       className="h-full w-full object-cover"
                     />
                   </div>

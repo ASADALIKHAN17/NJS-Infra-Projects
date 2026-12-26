@@ -39,6 +39,11 @@ export function Footer() {
                 </a>
               </li>
               <li>
+                <a href="#faq" className="hover:text-[#C2410C] hover:underline">
+                  FAQs
+                </a>
+              </li>
+              <li>
                 <a href="#contact" className="hover:text-[#C2410C] hover:underline">
                   Request Site Visit
                 </a>

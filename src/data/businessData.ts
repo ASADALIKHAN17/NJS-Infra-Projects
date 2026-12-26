@@ -667,3 +667,38 @@ export const PROJECT_GALLERY: GalleryProject[] = [
       '3D design view of a law office pantry in light grey woodgrain with gold trim, under-cabinet lighting, and tall storage',
   },
 ];
+
+export const SITE_URL = 'https://www.njsinfo.com';
+
+export const FAQS: Array<{question: string; answer: string}> = [
+  {
+    question: 'Which areas does NJS Infra Projects serve?',
+    answer:
+      'NJS Infra Projects serves Dombivli, Thane, Kalyan, Navi Mumbai, and the wider Mumbai Metropolitan Region (MMR).',
+  },
+  {
+    question: 'What does a turnkey civil and interior contractor do?',
+    answer:
+      'A turnkey contractor manages every stage of a project — structural and civil work, concealed electrical and plumbing (MEP), false ceilings, flooring, custom carpentry, painting, and final handover — as a single point of accountability instead of coordinating separate trades.',
+  },
+  {
+    question: 'What services does NJS Infra Projects provide?',
+    answer:
+      'We deliver three integrated disciplines: civil and interior finishing work (masonry, waterproofing, tiling, false ceilings, POP punning, painting); furniture and carpentry work (modular kitchens, wardrobes, TV units, workstations, acoustic paneling, flush doors); and electrical and MEP work (concealed wiring, distribution boards, architectural lighting, HVAC ducting coordination, concealed plumbing).',
+  },
+  {
+    question: 'Do you handle both residential and commercial projects?',
+    answer:
+      'Yes. We complete turnkey interiors for residential apartments and villas as well as commercial offices, clinics, retail stores, cafés, and hospitality spaces across MMR.',
+  },
+  {
+    question: 'Where is NJS Infra Projects based?',
+    answer:
+      'Our office is at Casa Fresca D-109, Lodha Phase-2, Khoni Village, Taloja Bypass Road, Dombivli – 421204, Maharashtra.',
+  },
+  {
+    question: 'How do I request a site visit or estimate?',
+    answer:
+      'Call or WhatsApp +91 91674 95235 or +91 80800 87771, email njsinfraprojects9@gmail.com, or use the site visit form on this page. Share your site location, space type, and scope of work.',
+  },
+];

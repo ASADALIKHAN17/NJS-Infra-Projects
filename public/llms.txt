@@ -1,0 +1,51 @@
+# NJS Infra Projects
+
+> NJS Infra Projects is a turnkey civil and interior contracting firm based in Dombivli, Maharashtra, serving residential and commercial clients across Dombivli, Thane, Kalyan, Navi Mumbai and the Mumbai Metropolitan Region (MMR). It is a single-point execution partner for civil finishing, custom carpentry, and electrical & MEP work — from structural modification to final handover.
+
+## Key Facts
+
+- **Business name:** NJS Infra Projects
+- **Tagline:** Engineering Infrastructure. Crafting Exceptional Spaces.
+- **Business type:** Turnkey civil and interior contractor (General Contractor)
+- **Service area:** Dombivli, Thane, Kalyan, Navi Mumbai, and the wider Mumbai Metropolitan Region (MMR), Maharashtra, India
+- **Office address:** Casa Fresca D-109, Lodha Phase-2, Khoni Village, Taloja Bypass Road, Dombivli – 421204, Maharashtra, India
+- **Phone / WhatsApp:** +91 91674 95235, +91 80800 87771
+- **Email:** njsinfraprojects9@gmail.com
+- **Instagram:** [@njsinfraprojects9](https://www.instagram.com/njsinfraprojects9/)
+- **Website:** https://www.njsinfo.com/
+
+## Services
+
+- [Civil & Interior Finishing Work](https://www.njsinfo.com/#civil): structural masonry, RCC modifications, waterproofing, vitrified and marble tiling, gypsum and grid false ceilings, POP punning, on-site carpentry, interior and exterior painting.
+- [Furniture & Carpentry Work](https://www.njsinfo.com/#carpentry): custom modular kitchens, sliding and hinged wardrobes, TV units, executive office desks, modular workstations, acoustic wall paneling, flush doors.
+- [Electrical & MEP Work](https://www.njsinfo.com/#mep): concealed electrical wiring, distribution board setup, architectural COB and LED profile lighting, HVAC ducting coordination, concealed sanitary plumbing.
+
+## Execution Process
+
+1. **Structural & Civil Foundation** — site survey, demolition, structural masonry, RCC modifications, multi-coat waterproofing.
+2. **Concealed Electrical & MEP Rough-In** — conduit routing, DB positioning, concealed sanitary plumbing with pressure testing, HVAC ducting coordination.
+3. **False Ceilings, Flooring & Carpentry** — vitrified and marble tiling, gypsum and grid false ceilings, POP punning, modular kitchens, wardrobes, workstations, acoustic paneling, flush doors.
+4. **Architectural Lighting, Paint & Handover** — interior and exterior painting, COB and LED profile light installation, sanitary fixtures, hardware alignment, snag clearance and handover.
+
+## Project Portfolio
+
+NJS Infra Projects has completed 38 documented residential and commercial interior projects in its gallery, covering residential interiors, healthcare and clinical spaces, retail and hospitality, and office interiors.
+
+- [Project gallery](https://www.njsinfo.com/#projects)
+
+## Frequently Asked Questions
+
+- **Which areas does NJS Infra Projects serve?** Dombivli, Thane, Kalyan, Navi Mumbai, and the wider Mumbai Metropolitan Region (MMR).
+- **What does a turnkey civil and interior contractor do?** Manages every stage — civil work, MEP, ceilings, flooring, carpentry, painting, and handover — as a single point of accountability instead of coordinating separate trades.
+- **Do you handle both residential and commercial projects?** Yes — apartments and villas, plus offices, clinics, retail stores, cafés, and hospitality spaces.
+- **How do I request a site visit or estimate?** Call or WhatsApp +91 91674 95235 or +91 80800 87771, email njsinfraprojects9@gmail.com, or use the site visit form at https://www.njsinfo.com/#contact.
+
+## Full Content
+
+- [Full site content for AI systems](https://www.njsinfo.com/llms-full.txt): complete services, process, FAQ and 38-project portfolio in plain text.
+
+## Optional
+
+- [Home page](https://www.njsinfo.com/): full website with services, process, project gallery, FAQ and contact form.
+- [Contact / Request a site visit](https://www.njsinfo.com/#contact)
+- [Sitemap](https://www.njsinfo.com/sitemap.xml)

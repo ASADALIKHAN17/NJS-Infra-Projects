@@ -63,6 +63,8 @@ export function HeroSection({onRequestSiteVisit}: HeroSectionProps) {
                 src={HERO_IMAGE.src}
                 alt={HERO_IMAGE.alt}
                 fallbackTitle="NJS Infra Projects — Turnkey Interior Craftsmanship"
+                priority
+                sizes="(min-width: 1024px) 50vw, 100vw"
                 className="h-full w-full object-cover lg:h-full"
               />
               <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#111827]/85 via-[#111827]/35 to-transparent p-5 sm:p-6">

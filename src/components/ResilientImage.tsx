@@ -1,6 +1,7 @@
 "use client";
 
 import {useState} from 'react';
+import Image from 'next/image';
 import {Building2} from 'lucide-react';
 
 interface ResilientImageProps {
@@ -8,6 +9,8 @@ interface ResilientImageProps {
   alt: string;
   className?: string;
   fallbackTitle?: string;
+  sizes?: string;
+  priority?: boolean;
 }
 
 export function ResilientImage({
@@ -15,6 +18,8 @@ export function ResilientImage({
   alt,
   className = '',
   fallbackTitle,
+  sizes = '100vw',
+  priority = false,
 }: ResilientImageProps) {
   const [hasError, setHasError] = useState(false);
 
@@ -35,12 +40,12 @@ export function ResilientImage({
   }
 
   return (
-    <img
+    <Image
       src={src}
       alt={alt}
-      loading="lazy"
-      decoding="async"
-      referrerPolicy="no-referrer"
+      fill
+      sizes={sizes}
+      priority={priority}
       onError={() => setHasError(true)}
       className={className}
     />

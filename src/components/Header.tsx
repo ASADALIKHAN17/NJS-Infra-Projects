@@ -13,6 +13,7 @@ const NAV_LINKS = [
   {label: 'Services', href: '#services'},
   {label: 'Process', href: '#process'},
   {label: 'Projects', href: '#projects'},
+  {label: 'FAQ', href: '#faq'},
   {label: 'Contact', href: '#contact'},
 ];
 
@@ -40,7 +41,7 @@ export function Header({onRequestSiteVisit}: HeaderProps) {
 
         <nav
           aria-label="Primary Navigation"
-          className="hidden md:flex items-center gap-8 text-sm font-medium text-[#4B5563]"
+          className="hidden md:flex items-center gap-5 lg:gap-7 xl:gap-8 text-sm font-medium text-[#4B5563]"
         >
           {NAV_LINKS.map((item) => (
             <a
