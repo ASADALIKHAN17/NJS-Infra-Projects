@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import {BUSINESS_INFO} from '../data/businessData';
 
 export function Footer() {
@@ -6,12 +7,22 @@ export function Footer() {
       <div className="mx-auto max-w-[1320px] px-6 py-12 lg:px-10">
         <div className="grid grid-cols-1 gap-8 border-b border-[#111827]/10 pb-10 md:grid-cols-12">
           <div className="md:col-span-5">
-            <p className="font-display text-lg font-bold tracking-tight text-[#111827]">
-              {BUSINESS_INFO.name}
-            </p>
-            <p className="mt-2 text-sm font-medium text-[#C2410C]">{BUSINESS_INFO.tagline}</p>
+            <Image
+              src="/brand/njs-logo-full.png"
+              alt={BUSINESS_INFO.name}
+              width={786}
+              height={300}
+              className="h-12 w-auto"
+            />
+            <p className="mt-3 text-sm font-medium text-[#C2410C]">{BUSINESS_INFO.tagline}</p>
             <p className="mt-3 max-w-sm text-sm leading-relaxed text-[#4B5563]">
               {BUSINESS_INFO.address}
+            </p>
+            <p className="mt-2 text-xs text-[#6B7280]">
+              GSTIN:{' '}
+              <span className="font-mono tracking-tight text-[#374151]">
+                {BUSINESS_INFO.gstin}
+              </span>
             </p>
           </div>
 
@@ -26,6 +37,11 @@ export function Footer() {
               <li>
                 <a href="#services" className="hover:text-[#C2410C] hover:underline">
                   Service Breakdown
+                </a>
+              </li>
+              <li>
+                <a href="#areas" className="hover:text-[#C2410C] hover:underline">
+                  Areas We Serve
                 </a>
               </li>
               <li>

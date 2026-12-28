@@ -3,6 +3,12 @@ import { DM_Sans, JetBrains_Mono, Outfit } from "next/font/google";
 import "./globals.css";
 import { JsonLd } from "../src/components/JsonLd";
 import { getSiteSchema } from "../src/lib/schema";
+import {
+  OG_DESCRIPTION,
+  OG_TITLE,
+  SITE_DESCRIPTION,
+  SITE_TITLE,
+} from "../src/lib/seo";
 import { SITE_URL } from "../src/data/businessData";
 
 const outfit = Outfit({
@@ -25,26 +31,22 @@ const jetbrainsMono = JetBrains_Mono({
 
 const siteSchema = getSiteSchema();
 
-const TITLE = "Civil & Interior Contractor in Dombivli & MMR | NJS Infra Projects";
-const DESCRIPTION =
-  "Turnkey civil and interior contracting in Dombivli, Thane, Kalyan & Navi Mumbai — civil finishing, custom carpentry, electrical & MEP under one roof.";
-const OG_TITLE = "NJS Infra Projects | Turnkey Civil & Interior Contracting";
-const OG_DESCRIPTION =
-  "Single-point turnkey execution for residential and commercial interiors across Dombivli, Thane, Kalyan, Navi Mumbai & MMR — civil, carpentry & MEP.";
-
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: TITLE,
+    default: SITE_TITLE,
     template: "%s | NJS Infra Projects",
   },
-  description: DESCRIPTION,
+  description: SITE_DESCRIPTION,
   applicationName: "NJS Infra Projects",
   keywords: [
     "NJS Infra Projects",
+    "interior contractor Dombivli",
+    "civil contractor Kalyan",
     "turnkey interior contractor Dombivli",
-    "civil and interior contractor Mumbai",
+    "interior contractor Kalyan",
     "interior contractor Thane",
+    "civil and interior contractor Mumbai",
     "modular carpentry MMR",
     "electrical and MEP contractor Navi Mumbai",
     "commercial fit-out contractor MMR",
@@ -67,7 +69,7 @@ export const metadata: Metadata = {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "NJS Infra Projects — Engineering Infrastructure. Crafting Exceptional Spaces.",
+        alt: "NJS Infra Projects — Engineering Infrastructure. Crafting Exceptional Spaces. Serving Dombivli, Kalyan, Thane, Navi Mumbai & MMR.",
       },
     ],
   },

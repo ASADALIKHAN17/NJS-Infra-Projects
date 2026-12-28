@@ -31,7 +31,12 @@ export const BUSINESS_INFO = {
     'Mumbai Metropolitan Region (MMR)',
   ],
   address:
-    'Casa Fresca D-109, Lodha Phase-2, Khoni Village, Taloja Bypass Road, Dombivali – 421204, Maharashtra',
+    '1st Floor, Flat No. 109, Fresca Wing D, 16th Street, Multilevel Parking, Palava City Phase 2, Kalyan, Thane, Maharashtra 421204',
+  gstin: '27BMKPS5211G1ZY',
+  workingHours: {
+    days: 'Mon–Sat',
+    time: '9:30 AM – 7:00 PM',
+  },
   phones: [
     {display: '+91 9167495235', href: 'tel:+919167495235', waNumber: '919167495235'},
     {display: '+91 8080087771', href: 'tel:+918080087771', waNumber: '918080087771'},
@@ -694,7 +699,7 @@ export const FAQS: Array<{question: string; answer: string}> = [
   {
     question: 'Where is NJS Infra Projects based?',
     answer:
-      'Our office is at Casa Fresca D-109, Lodha Phase-2, Khoni Village, Taloja Bypass Road, Dombivli – 421204, Maharashtra.',
+      'Our office is at 1st Floor, Flat No. 109, Fresca Wing D, 16th Street, Multilevel Parking, Palava City Phase 2, Kalyan, Thane, Maharashtra 421204.',
   },
   {
     question: 'How do I request a site visit or estimate?',
