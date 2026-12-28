@@ -30,37 +30,37 @@ export function Footer() {
             <p className="text-xs font-medium text-[#6B7280]">Navigation</p>
             <ul className="mt-3 space-y-2 text-sm text-[#374151]">
               <li>
-                <a href="#about" className="hover:text-[#C2410C] hover:underline">
+                <a href="/#about" className="hover:text-[#C2410C] hover:underline">
                   About Us
                 </a>
               </li>
               <li>
-                <a href="#services" className="hover:text-[#C2410C] hover:underline">
+                <a href="/#services" className="hover:text-[#C2410C] hover:underline">
                   Service Breakdown
                 </a>
               </li>
               <li>
-                <a href="#areas" className="hover:text-[#C2410C] hover:underline">
+                <a href="/#areas" className="hover:text-[#C2410C] hover:underline">
                   Areas We Serve
                 </a>
               </li>
               <li>
-                <a href="#process" className="hover:text-[#C2410C] hover:underline">
+                <a href="/#process" className="hover:text-[#C2410C] hover:underline">
                   Turnkey Workflow
                 </a>
               </li>
               <li>
-                <a href="#projects" className="hover:text-[#C2410C] hover:underline">
+                <a href="/#projects" className="hover:text-[#C2410C] hover:underline">
                   Completed Projects
                 </a>
               </li>
               <li>
-                <a href="#faq" className="hover:text-[#C2410C] hover:underline">
+                <a href="/#faq" className="hover:text-[#C2410C] hover:underline">
                   FAQs
                 </a>
               </li>
               <li>
-                <a href="#contact" className="hover:text-[#C2410C] hover:underline">
+                <a href="/#contact" className="hover:text-[#C2410C] hover:underline">
                   Request Site Visit
                 </a>
               </li>
@@ -104,7 +104,12 @@ export function Footer() {
 
         <div className="mt-8 flex flex-col justify-between gap-4 text-xs text-[#6B7280] sm:flex-row sm:items-center">
           <p>© {new Date().getFullYear()} {BUSINESS_INFO.name}. All rights reserved.</p>
-          <p>Dombivli · Thane · Kalyan · Navi Mumbai · MMR</p>
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
+            <p>Dombivli · Thane · Kalyan · Navi Mumbai · MMR</p>
+            <a href="/privacy" className="hover:text-[#C2410C] hover:underline">
+              Privacy Policy
+            </a>
+          </div>
         </div>
       </div>
     </footer>
