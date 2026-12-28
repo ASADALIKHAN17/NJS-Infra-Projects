@@ -5,6 +5,7 @@ import {
   SERVICE_DISCIPLINES,
   SITE_URL,
 } from '../data/businessData';
+import {SITE_DESCRIPTION, SITE_TITLE} from './seo';
 
 const BUSINESS_ID = `${SITE_URL}/#business`;
 const WEBSITE_ID = `${SITE_URL}/#website`;
@@ -62,12 +63,28 @@ export function getSiteSchema() {
         address: {
           '@type': 'PostalAddress',
           streetAddress:
-            'Casa Fresca D-109, Lodha Phase-2, Khoni Village, Taloja Bypass Road',
-          addressLocality: 'Dombivli',
+            '1st Floor, Flat No. 109, Fresca Wing D, 16th Street, Multilevel Parking, Palava City Phase 2',
+          addressLocality: 'Kalyan',
           addressRegion: 'Maharashtra',
           postalCode: '421204',
           addressCountry: 'IN',
         },
+        vatID: BUSINESS_INFO.gstin,
+        openingHoursSpecification: [
+          {
+            '@type': 'OpeningHoursSpecification',
+            dayOfWeek: [
+              'Monday',
+              'Tuesday',
+              'Wednesday',
+              'Thursday',
+              'Friday',
+              'Saturday',
+            ],
+            opens: '09:30',
+            closes: '19:00',
+          },
+        ],
         areaServed,
         contactPoint: contactPoints,
         sameAs: [BUSINESS_INFO.instagramUrl],
@@ -107,9 +124,8 @@ export function getSiteSchema() {
         '@type': 'WebPage',
         '@id': WEBPAGE_ID,
         url: `${SITE_URL}/`,
-        name: `${BUSINESS_INFO.name} | Turnkey Civil & Interior Contractor in Dombivli & MMR`,
-        description:
-          'Turnkey civil and interior contracting in Dombivli, Thane, Kalyan & Navi Mumbai — civil finishing, custom carpentry, electrical & MEP under one roof.',
+        name: `${SITE_TITLE} | ${BUSINESS_INFO.name}`,
+        description: SITE_DESCRIPTION,
         inLanguage: 'en-IN',
         isPartOf: {'@id': WEBSITE_ID},
         about: {'@id': BUSINESS_ID},

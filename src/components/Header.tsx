@@ -1,6 +1,7 @@
 "use client";
 
 import {useState} from 'react';
+import Image from 'next/image';
 import {Menu, X} from 'lucide-react';
 import {BUSINESS_INFO} from '../data/businessData';
 
@@ -11,6 +12,7 @@ interface HeaderProps {
 const NAV_LINKS = [
   {label: 'About', href: '#about'},
   {label: 'Services', href: '#services'},
+  {label: 'Areas', href: '#areas'},
   {label: 'Process', href: '#process'},
   {label: 'Projects', href: '#projects'},
   {label: 'FAQ', href: '#faq'},
@@ -34,14 +36,22 @@ export function Header({onRequestSiteVisit}: HeaderProps) {
       <div className="mx-auto flex h-16 max-w-[1320px] items-center justify-between gap-8 px-6 lg:px-10">
         <a
           href="#top"
-          className="font-display text-lg font-bold tracking-tight text-[#111827] whitespace-nowrap shrink-0"
+          aria-label={`${BUSINESS_INFO.name} — back to top`}
+          className="shrink-0"
         >
-          {BUSINESS_INFO.name}
+          <Image
+            src="/brand/njs-logo-full.png"
+            alt={`${BUSINESS_INFO.name} — turnkey civil and interior contractor`}
+            width={786}
+            height={300}
+            priority
+            className="h-10 w-auto sm:h-11 lg:h-12"
+          />
         </a>
 
         <nav
           aria-label="Primary Navigation"
-          className="hidden md:flex items-center gap-5 lg:gap-7 xl:gap-8 text-sm font-medium text-[#4B5563]"
+          className="hidden md:flex items-center gap-5 lg:gap-6 xl:gap-8 text-sm font-medium text-[#4B5563]"
         >
           {NAV_LINKS.map((item) => (
             <a
