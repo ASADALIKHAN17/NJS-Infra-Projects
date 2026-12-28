@@ -1,10 +1,11 @@
 "use client";
 
-import {FormEvent, useEffect, useState} from 'react';
+import {FormEvent, useEffect, useRef, useState} from 'react';
 import {
   Check,
   Copy,
   Instagram,
+  Loader2,
   Mail,
   MapPin,
   MessageSquare,
@@ -50,6 +51,11 @@ export function ContactSection({
   });
   const [errors, setErrors] = useState<FormErrors>({});
   const [submittedInquiry, setSubmittedInquiry] = useState<FormState | null>(null);
+  const [submitStatus, setSubmitStatus] = useState<'idle' | 'submitting' | 'sent' | 'failed'>(
+    'idle'
+  );
+  const [honeypot, setHoneypot] = useState('');
+  const startedAtRef = useRef(Date.now());
   const [copiedEmail, setCopiedEmail] = useState(false);
 
   useEffect(() => {
@@ -66,8 +72,11 @@ export function ContactSection({
       nextErrors.name = 'Please enter your full name.';
     }
     const digitsOnly = data.phone.replace(/\D/g, '');
-    if (digitsOnly.length < 10) {
-      nextErrors.phone = 'Please enter a valid 10-digit phone or WhatsApp number.';
+    let localPhone = digitsOnly;
+    if (digitsOnly.length === 12 && digitsOnly.startsWith('91')) localPhone = digitsOnly.slice(2);
+    else if (digitsOnly.length === 11 && digitsOnly.startsWith('0')) localPhone = digitsOnly.slice(1);
+    if (!/^[6-9]\d{9}$/.test(localPhone)) {
+      nextErrors.phone = 'Please enter a valid 10-digit Indian mobile number.';
     }
     if (data.email.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email.trim())) {
       nextErrors.email = 'Please enter a valid email address.';
@@ -75,7 +84,7 @@ export function ContactSection({
     return nextErrors;
   };
 
-  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const validationErrors = validate(formState);
     if (Object.keys(validationErrors).length > 0) {
@@ -83,8 +92,50 @@ export function ContactSection({
       return;
     }
     setErrors({});
-    setSubmittedInquiry(formState);
+    setSubmitStatus('submitting');
+
+    const params = new URLSearchParams(window.location.search);
+    try {
+      const response = await fetch('/api/lead', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({
+          source: 'contact_form',
+          name: formState.name.trim(),
+          phone: formState.phone.trim(),
+          email: formState.email.trim(),
+          region: formState.region,
+          spaceType: formState.spaceType,
+          scope: formState.scope,
+          notes: formState.notes.trim(),
+          page: window.location.pathname,
+          referrer: document.referrer.slice(0, 300),
+          utmSource: params.get('utm_source') ?? '',
+          utmMedium: params.get('utm_medium') ?? '',
+          utmCampaign: params.get('utm_campaign') ?? '',
+          company: honeypot,
+          elapsedMs: Date.now() - startedAtRef.current,
+          consent: 'privacy-v1',
+        }),
+      });
+      const data = (await response.json().catch(() => null)) as {ok?: boolean} | null;
+      setSubmittedInquiry(formState);
+      setSubmitStatus(response.ok && data?.ok ? 'sent' : 'failed');
+      startedAtRef.current = Date.now();
+    } catch {
+      setSubmittedInquiry(formState);
+      setSubmitStatus('failed');
+    }
   };
+
+  const resetInquiry = () => {
+    setSubmittedInquiry(null);
+    setSubmitStatus('idle');
+    setHoneypot('');
+    startedAtRef.current = Date.now();
+  };
+
+  const deliveryFailed = submitStatus === 'failed';
 
   const handleCopyEmail = async () => {
     try {
@@ -252,18 +303,33 @@ export function ContactSection({
             {submittedInquiry ? (
               <div className="flex h-full flex-col justify-between rounded-lg border border-[#111827]/10 bg-[#F8FAFC] p-6 sm:p-8">
                 <div>
-                  <div className="inline-flex items-center gap-2 text-sm font-medium text-[#15803D]">
-                    <Check className="h-4 w-4" />
-                    <span>Site Visit Brief Prepared</span>
-                  </div>
+                  {deliveryFailed ? (
+                    <div className="inline-flex items-center gap-2 text-sm font-medium text-[#B91C1C]">
+                      <span>Couldn&apos;t send automatically</span>
+                    </div>
+                  ) : (
+                    <div className="inline-flex items-center gap-2 text-sm font-medium text-[#15803D]">
+                      <Check className="h-4 w-4" />
+                      <span>Request received</span>
+                    </div>
+                  )}
                   <h3 className="mt-3 font-display text-2xl font-semibold text-[#111827]">
-                    Thank you, {submittedInquiry.name}.
+                    {deliveryFailed
+                      ? `Almost done, ${submittedInquiry.name}.`
+                      : `Thank you, ${submittedInquiry.name}.`}
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-[#4B5563]">
-                    Your project inquiry details have been validated and formatted. Send them
-                    directly to our engineering desk via WhatsApp or Email for immediate site visit
-                    scheduling.
-                  </p>
+                  {deliveryFailed ? (
+                    <p className="mt-2 text-sm leading-relaxed text-[#4B5563]">
+                      We couldn&apos;t deliver your request automatically. Tap below to send it
+                      directly via WhatsApp or email — we&apos;ll call you back within the working
+                      hours (Mon–Sat, 9:30 AM–7:00 PM).
+                    </p>
+                  ) : (
+                    <p className="mt-2 text-sm leading-relaxed text-[#4B5563]">
+                      We&apos;ve received your site visit request. Our team will call you back
+                      within the working hours (Mon–Sat, 9:30 AM–7:00 PM).
+                    </p>
+                  )}
 
                   <dl className="mt-6 grid grid-cols-1 gap-4 border-y border-[#111827]/10 py-5 text-sm sm:grid-cols-2">
                     <div>
@@ -287,32 +353,45 @@ export function ContactSection({
                   </dl>
                 </div>
 
-                <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
-                  <a
-                    href={buildWhatsAppUrl(submittedInquiry)}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-md bg-[#C2410C] px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#9A3412] whitespace-nowrap shrink-0"
-                  >
-                    <MessageSquare className="h-4 w-4" />
-                    <span>Send via WhatsApp</span>
-                  </a>
+                <div className="mt-8">
+                  {!deliveryFailed && (
+                    <p className="text-xs font-medium text-[#6B7280]">
+                      Want to talk sooner? You can also reach us directly:
+                    </p>
+                  )}
+                  <div className="mt-2 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+                    <a
+                      href={buildWhatsAppUrl(submittedInquiry)}
+                      target="_blank"
+                      rel="noreferrer"
+                      className={
+                        deliveryFailed
+                          ? 'inline-flex min-h-[44px] shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-md bg-[#C2410C] px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#9A3412]'
+                          : 'inline-flex min-h-[44px] shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-md border border-[#111827] bg-white px-5 py-2.5 text-sm font-medium text-[#111827] transition-colors hover:bg-[#F3F4F6]'
+                      }
+                    >
+                      <MessageSquare className="h-4 w-4" />
+                      <span>
+                        {deliveryFailed ? 'Send on WhatsApp instead' : 'Send via WhatsApp'}
+                      </span>
+                    </a>
 
-                  <a
-                    href={buildMailtoUrl(submittedInquiry)}
-                    className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-md border border-[#111827] bg-white px-5 py-2.5 text-sm font-medium text-[#111827] transition-colors hover:bg-[#F3F4F6] whitespace-nowrap shrink-0"
-                  >
-                    <Mail className="h-4 w-4" />
-                    <span>Send via Email</span>
-                  </a>
+                    <a
+                      href={buildMailtoUrl(submittedInquiry)}
+                      className="inline-flex min-h-[44px] shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-md border border-[#111827] bg-white px-5 py-2.5 text-sm font-medium text-[#111827] transition-colors hover:bg-[#F3F4F6]"
+                    >
+                      <Mail className="h-4 w-4" />
+                      <span>Send via Email</span>
+                    </a>
 
-                  <button
-                    type="button"
-                    onClick={() => setSubmittedInquiry(null)}
-                    className="inline-flex min-h-[44px] items-center justify-center px-3 py-2 text-sm font-medium text-[#4B5563] underline underline-offset-4 hover:text-[#111827] cursor-pointer"
-                  >
-                    Edit Inquiry
-                  </button>
+                    <button
+                      type="button"
+                      onClick={resetInquiry}
+                      className="inline-flex min-h-[44px] cursor-pointer items-center justify-center px-3 py-2 text-sm font-medium text-[#4B5563] underline underline-offset-4 hover:text-[#111827]"
+                    >
+                      {deliveryFailed ? 'Edit Inquiry' : 'Send another request'}
+                    </button>
+                  </div>
                 </div>
               </div>
             ) : (
@@ -500,11 +579,50 @@ export function ContactSection({
                 <div className="pt-2">
                   <button
                     type="submit"
-                    className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-md bg-[#C2410C] px-6 py-3 text-sm font-medium text-white transition-colors duration-150 hover:bg-[#9A3412] cursor-pointer sm:w-auto"
+                    disabled={submitStatus === 'submitting'}
+                    className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-md bg-[#C2410C] px-6 py-3 text-sm font-medium text-white transition-colors duration-150 hover:bg-[#9A3412] cursor-pointer disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto"
                   >
-                    <Send className="h-4 w-4" />
-                    <span>Prepare Site Visit Request</span>
+                    {submitStatus === 'submitting' ? (
+                      <>
+                        <Loader2 className="h-4 w-4 animate-spin" />
+                        <span>Sending request…</span>
+                      </>
+                    ) : (
+                      <>
+                        <Send className="h-4 w-4" />
+                        <span>Request Site Visit</span>
+                      </>
+                    )}
                   </button>
+                  <p className="mt-3 text-xs leading-relaxed text-[#6B7280]">
+                    We&apos;ll call you back within the working hours (Mon–Sat, 9:30 AM–7:00 PM).
+                    By requesting a site visit you agree to be contacted about your enquiry.{' '}
+                    <a
+                      href="/privacy"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="underline underline-offset-2 hover:text-[#C2410C]"
+                    >
+                      Privacy Policy
+                    </a>
+                    .
+                  </p>
+                </div>
+
+                <div
+                  aria-hidden="true"
+                  className="absolute -left-[9999px] top-auto h-px w-px overflow-hidden"
+                >
+                  <label htmlFor="inquiry-company">Company</label>
+                  <input
+                    id="inquiry-company"
+                    name="company"
+                    type="text"
+                    tabIndex={-1}
+                    autoComplete="off"
+                    value={honeypot}
+                    onChange={(e) => setHoneypot(e.target.value)}
+                  />
                 </div>
               </form>
             )}

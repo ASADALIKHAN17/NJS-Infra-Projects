@@ -4,6 +4,7 @@ import {useEffect, useState} from 'react';
 import {ChevronLeft, ChevronRight, Expand, X} from 'lucide-react';
 import {GalleryCategory, GalleryProject, PROJECT_GALLERY} from '../data/businessData';
 import {ResilientImage} from './ResilientImage';
+import {ProjectCallbackBar} from './ProjectCallbackBar';
 
 interface GallerySectionProps {
   onRequestSiteVisit: () => void;
@@ -190,7 +191,7 @@ export function GallerySection({onRequestSiteVisit}: GallerySectionProps) {
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="relative flex max-h-[90vh] w-full max-w-4xl flex-col overflow-hidden rounded-lg border border-white/15 bg-white"
+            className="relative flex max-h-[90vh] w-full max-w-4xl flex-col overflow-y-auto rounded-lg border border-white/15 bg-white"
           >
             <div className="flex items-center justify-between gap-4 border-b border-[#111827]/10 px-5 py-3.5">
               <div className="min-w-0">
@@ -213,7 +214,7 @@ export function GallerySection({onRequestSiteVisit}: GallerySectionProps) {
             </div>
 
             <div className="relative bg-[#111827]">
-              <div className="relative aspect-[4/3] max-h-[60vh] w-full overflow-hidden">
+              <div className="relative aspect-[4/3] max-h-[38vh] w-full overflow-hidden sm:max-h-[42vh]">
                 <ResilientImage
                   src={lightboxProject.imagePath}
                   alt={lightboxProject.imageAlt}
@@ -250,6 +251,8 @@ export function GallerySection({onRequestSiteVisit}: GallerySectionProps) {
                 </p>
               </div>
             </div>
+
+            <ProjectCallbackBar key={lightboxProject.id} project={lightboxProject} />
           </div>
         </div>
       )}
